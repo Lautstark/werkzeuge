@@ -64,7 +64,7 @@
     "svelte": "^5"
   },
   "devDependencies": {
-    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/changelog": "^8.0.0",
     "@semantic-release/git": "^11.0.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
     "@types/node": "^24.19.0",
